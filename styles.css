@@ -1,0 +1,66 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    color: black;
+    background-color: white;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+/* Container */
+.container {
+    width: 600px;
+    height: 400px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 2px solid #ddd;
+    position: relative;
+    border-radius: 8px;
+}
+
+/* Moving Box */
+#box {
+    width: 50px;
+    height: 50px;
+    background: #f4c430;
+    /* yellow */
+    position: absolute;
+    top: 175px;
+    left: 275px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Controls */
+.controls {
+    width: 600px;
+    margin: 20px auto 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.counter {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+button {
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    background: #3b82f6;
+    color: #fff;
+    border-radius: 4px;
+}
+
+button:hover {
+    background: #2563eb;
+}
